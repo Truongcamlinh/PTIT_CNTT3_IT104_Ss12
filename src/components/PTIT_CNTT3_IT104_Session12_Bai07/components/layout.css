@@ -1,0 +1,51 @@
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.header {
+  background: #cbd5e0;
+  text-align: center;
+  padding: 20px;
+  font-size: 20px;
+  font-weight: bold;
+}
+.navbar {
+  background: #718096;
+  text-align: center;
+  padding: 10px;
+  color: white;
+}
+.body {
+  display: flex;
+  flex: 1;
+}
+.menu {
+  width: 20%;
+  background: #2f9e44;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+.main {
+  width: 60%;
+  background: #fff5f5;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  padding: 20px;
+}
+.article {
+  width: 20%;
+  background: #74c0fc;
+  text-align: center;
+  padding: 20px;
+}
+.cart {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 30px;
+  text-align: center;
+  border-radius: 8px;
+}
